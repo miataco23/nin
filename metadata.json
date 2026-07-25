@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Integration Guide",
+  "description": "Explains and integrates GitHub connection options including OAuth API and repository access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
